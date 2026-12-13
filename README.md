@@ -24,6 +24,17 @@
 
 默认显示 SPCX、NVDA、SNDK、BTC，每行 2 个。
 
+## 开机自启
+
+把 `启动TickBar.bat` 的快捷方式放进 Windows 启动文件夹，开机登录后就会自动运行：
+
+1. 按 `Win + R`，输入 `shell:startup`，回车打开启动文件夹
+   （即 `C:\Users\你的用户名\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\启动`）
+2. 右键拖动 `启动TickBar.bat` 到这个文件夹，松开后选「在当前位置创建快捷方式」
+3. 完成。下次开机登录后 TickBar 会自动出现在任务栏上
+
+不想自启了，把启动文件夹里的这个快捷方式删掉即可。
+
 ## 数据源
 
 - 股票：腾讯行情为主，新浪财经为备用
